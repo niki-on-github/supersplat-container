@@ -1,5 +1,5 @@
 FROM node:26-alpine AS build
-ARG SUPERSPLAT_VERSION=3.10.1
+ARG SUPERSPLAT_VERSION=3.10.2
 WORKDIR /app
 RUN apk add --no-cache git openssh-client
 RUN git clone --branch "v$SUPERSPLAT_VERSION" --single-branch https://github.com/playcanvas/supersplat.git
